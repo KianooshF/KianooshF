@@ -2,9 +2,9 @@
 
 # Hi there 👋 I'm Kianoosh
 
-### Engineer • Maker • Open Source Enthusiast
+### Engineer • Product Manager • Maker • Open Source Enthusiast
 
-*"I don't just write software. I build systems."*
+*"I don't just build products. I build systems."*
 
 </div>
 
@@ -12,24 +12,47 @@
 
 ## 🚀 About Me
 
-I'm an engineer who enjoys turning ideas into real products.
+I'm an engineer and **Product Manager** passionate about transforming ideas into reliable products and scalable systems.
 
-Most of my projects combine hardware and software, from embedded systems and
-firmware to desktop applications and automation tools.
+My interests go beyond writing software. I enjoy designing complete workflows, improving processes, and building systems that help people work more efficiently.
 
-I enjoy solving practical problems through engineering instead of simply writing code.
+Whether it's firmware, electronics, Linux, manufacturing, or business operations, I enjoy understanding how every piece fits into the bigger picture.
+
+---
+
+## 💼 What I Do
+
+- 📦 Product Management
+- ⚙️ System Design
+- 🐧 Linux & Open Source
+- 🔩 Embedded Systems
+- 🖨️ 3D Printing
+- 🤖 Automation
+- 📊 Process Improvement
+
+---
+
+## 🧠 Interests
+
+I enjoy designing systems such as:
+
+- Manufacturing Systems
+- Sales & CRM Systems
+- Workflow Automation
+- Production Management
+- Knowledge Management
+- Engineering Processes
+- Product Development Pipelines
+
+My goal is to replace repetitive work with well-designed systems.
 
 ---
 
 ## 🔧 Current Focus
 
-- 🐧 Linux (Fedora)
-- ⚡ Embedded Systems
-- 🖨️ 3D Printing
-- 🔩 Electronics Design
-- 🛠️ Open Source
-- 🤖 Automation
-- 📹 Technical Content Creation
+- Process Automation
+- CAD & Mechanical Design
+- Technical Content Creation
 
 ---
 
@@ -37,111 +60,66 @@ I enjoy solving practical problems through engineering instead of simply writing
 
 ### Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+- C
+- C#
+- Dart
 
 ### Development
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+- Linux (Fedora)
+- Git
+- GitHub
 
-### CAD & Hardware
+### Engineering
 
-- FreeCAD
+- Vscode
+- Altium Desiner
 - KiCad
-- Marlin Firmware
+- FreeCAD
+- Marlin & Klipper Firmware 
 - STM32
 - AVR
 - ESP32
+  
 
 ---
 
-## 📦 What You'll Find Here
+## 📦 What You'll Find Here (in progress)
 
-- Firmware
 - Embedded Projects
-- Linux Tools
+- Firmware
+- Linux Utilities
+- Automation Tools
 - CAD Models
 - Electronics
-- 3D Printing
-- Automation Scripts
+- Manufacturing Tools
+- Business Process Automation
 - Experimental Ideas
 
 ---
 
 ## 🌱 Philosophy
 
-```
-Learn.
-Build.
-Break.
-Fix.
-Share.
-Repeat.
+```text
+Think in systems.
+Build with purpose.
+Automate the repetitive.
+Share the knowledge.
+Never stop improving.
 ```
 
 ---
 
-## 📈 GitHub Stats
+## 🎯 Mission
 
-<p align="center">
+Building products is great.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=github_dark"/>
+Building systems that continuously create great products is even better.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=github_dark"/>
-
-</p>
-
----
-
-## 🔥 Current Mission
-
-Building useful open-source projects that connect:
-
-```
-Hardware
-      │
-      ▼
- Firmware
-      │
-      ▼
- Software
-      │
-      ▼
- Real World Solutions
-```
+I enjoy engineering solutions that connect people, processes, software, and hardware into one efficient ecosystem.
 
 ---
 
 ## 📺 Side Quest
 
-Creating engineering content to document projects, share knowledge,
-and inspire others to build.
-
----
-
-<div align="center">
-
-### Thanks for visiting!
-
-⭐ If one of my projects helps you, consider giving it a star.
-
-</div>
-
-<!--
-**KianooshF/KianooshF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Creating technical content and documenting projects to help others build, learn, and improve.
